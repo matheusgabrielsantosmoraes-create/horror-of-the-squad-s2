@@ -1,0 +1,27 @@
+name: Analisar projeto HORROR OF THE SQUAD S2
+
+on:
+  workflow_dispatch:
+
+jobs:
+  analisar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Extrair ZIP
+        run: unzip HORROR_OF_THE_SQUAD_S2_V3.zip -d projeto
+
+      - name: Analisar arquivos
+        run: |
+          echo "=== ESTRUTURA DO PROJETO ==="
+          find projeto -maxdepth 3 -type d
+          echo "=== ARQUIVOS IMPORTANTES ==="
+          find projeto -type f \( -name "ProjectVersion.txt" -o -name "*.unity" -o -name "*.prefab" -o -name "*.asmdef" -o -name "*.cs" \)
+          echo "=== VERIFICAR PROJECTSETTINGS ==="
+          if [ -d projeto/ProjectSettings ]; then
+            echo "ProjectSettings ENCONTRADO"
+          else
+            echo "ProjectSettings AUSENTE"
+          fi
