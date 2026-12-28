@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HORROR OF THE SQUAD S2</title>
+<style>
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px;
+}
+h1 { color: #d00000; }
+button {
+  background: #a00000;
+  color: white;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+}
+</style>
+</head>
+<body>
+<h1>HORROR OF THE SQUAD S2</h1>
+<p>O terror está começando...</p>
+<button onclick="alert('Prepare-se para sobreviver!')">JOGAR</button>
+</body>
+</html>
