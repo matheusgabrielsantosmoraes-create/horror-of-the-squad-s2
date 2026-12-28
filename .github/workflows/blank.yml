@@ -1,0 +1,16 @@
+# This is a basic workflow to help you get started with Aname: Verificar projeto HORROR OF THE SQUAD S2
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar arquivos do repositório
+        uses: actions/checkout@v4
+
+      - name: Verificar ZIP do jogo
+        run: |
+          ls -lh
+          unzip -l HORROR_OF_THE_SQUAD_S2_V3.zip
