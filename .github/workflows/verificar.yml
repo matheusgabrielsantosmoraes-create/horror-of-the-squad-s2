@@ -1,0 +1,16 @@
+name: Verificar ZIP do HORROR OF THE SQUAD S2
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar arquivos
+        uses: actions/checkout@v4
+
+      - name: Testar ZIP
+        run: |
+          unzip -t HORROR_OF_THE_SQUAD_S2_V3.zip
+          unzip -l HORROR_OF_THE_SQUAD_S2_V3.zip
